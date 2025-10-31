@@ -3,10 +3,12 @@
 #include <unistd.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/types.h>
 
 int main(int argc, char const *argv[])
 {
     pid_t pid; // 进程号的定义
+    
 
     int pipefd[2]; // 定义数组存储管道通信口
     int ret;       // 接收读取文件结果 1.正数为实际读取的字节 2. -1读取失败 3.0读完了数据(或对方关闭管道)
